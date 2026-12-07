@@ -1,0 +1,97 @@
+.home-profile .post-title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.home-profile .post-content {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.home-profile .post-content :is(h2, h3, strong) {
+    font-size: inherit;
+    font-weight: 600;
+}
+
+.home-profile .post-content a {
+    font-family: inherit;
+}
+
+.home-profile .profile-intro a {
+    color: inherit;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.home-profile a[href^="mailto:"] {
+    font-size: 16px;
+    font-weight: 400;
+    box-shadow: none;
+    text-decoration: none;
+}
+
+.home-card {
+    display: grid;
+    grid-template-columns: clamp(96px, 32%, 160px) minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+}
+
+.paper-figure {
+    position: relative;
+    aspect-ratio: 2 / 1;
+    background: white;
+}
+
+.home-card img.entry-thumb {
+    position: absolute;
+    inset: 0;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+.home-card h3 {
+    margin: 0;
+    line-height: 1.35;
+}
+
+.home-card h3 a {
+    color: var(--primary);
+    box-shadow: none;
+}
+
+.home-profile a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+.entry-copy p { margin: 0; }
+
+.home-card .entry-copy:only-child { grid-column: 1 / -1; }
+
+.home-profile .post-header,
+.profile-contact,
+.home-profile .post-content,
+.home-profile .post-content section,
+.paper-list,
+.entry-copy {
+    display: grid;
+}
+
+.home-profile .post-header { gap: 12px; margin-bottom: 16px; }
+.profile-contact { gap: 4px; justify-items: start; }
+.home-profile .post-content { gap: 32px; }
+.home-profile .post-content > p,
+.home-profile .post-content h2 { margin: 0; }
+.home-profile .post-content section { gap: 16px; }
+.paper-list { gap: 24px; }
+.entry-copy { gap: 8px; }
+
+@media (min-width: 601px) {
+    .main:has(> .home-profile) { --main-width: 792px; padding-inline: 20px; max-width: calc(var(--main-width) + 40px); }
+    .home-card { grid-template-columns: min(32%, 230px) minmax(0, 1fr); gap: 24px; align-items: center; }
+    .paper-figure { aspect-ratio: 5 / 3; }
+}

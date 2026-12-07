@@ -1,0 +1,18 @@
+{{ define "main" }}
+<article class="post-single home-profile">
+  <header class="post-header">
+    <img src="{{ "picture.JPG" | relURL }}" width="96" height="96" style="border-radius:50%;object-fit:cover" alt="">
+    <div class="profile-contact">
+      <h1 class="post-title">{{ .Title }}</h1>
+      {{ with .Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+    </div>
+  </header>
+  <div class="post-content">
+    <p class="profile-intro">{{ .Params.intro | markdownify }}</p>
+    <section aria-labelledby="works">
+      <h2 id="works">Works</h2>
+      <div class="paper-list">{{ .Content }}</div>
+    </section>
+  </div>
+</article>
+{{ end }}

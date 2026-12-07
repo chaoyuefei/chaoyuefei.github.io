@@ -1,0 +1,32 @@
+---
+title: Chaoyue Fei
+email: chaoyue.fei@vub.be
+intro: I am a joint PhD student at Vrije Universiteit Brussel and [Ghent University](https://research.ugent.be/web/person/chaoyue-fei-1/en). My research focuses on flexible, safe collaborative robots.
+---
+
+{{< work-card image="images/orchard-pruning.jpeg" alt="Simulated robot arm poses around a tree branch during orchard pruning" >}}
+
+### [Dual-Modal Motion Planning and Control for Robotic Orchard Pruning Under Uncertainties](https://doi.org/10.1109/TFR.2026.3735990)
+
+Gaoyuan Liu, Bas Boom, Yuri Durodie, Rathul Nengminza Sangma, **Chaoyue Fei**, Ann Nowe, and Bram Vanderborght
+
+IEEE Transactions on Field Robotics · 2026
+{{< /work-card >}}
+
+{{< work-card image="images/link-flexibility.jpg" alt="Simulation diagram showing the trajectory generator, controller, flexible-link manipulator and impact contact model" >}}
+
+### [Optimizing Link Flexibility for Safety and Dynamic Performance for Collaborative Manipulators](https://doi.org/10.1109/ACCESS.2026.3653650)
+
+Hafsa Nouhi, Thomas De Clercq, **Chaoyue Fei**, Frederik Ostyn, Bram Vanderborght, Guillaume Crevecoeur, and Greet Van de Perre
+
+IEEE Access · 2026
+{{< /work-card >}}
+
+{{< work-card image="images/flexible-link-control.jpg" alt="Flexible-link control diagram, experimental manipulator, and measured end-effector position and interaction force over time" >}}
+
+### [Flexible-Link Velocity-Bounding Proxy Based Sliding Mode Control](https://doi.org/10.1109/LRA.2025.3627382)
+
+Hafsa Nouhi, **Chaoyue Fei**, Thierry Hubert, and Greet Van de Perre
+
+IEEE Robotics and Automation Letters · 2026
+{{< /work-card >}}

@@ -1,0 +1,4 @@
+<article class="home-card">
+  {{ with .Get "image" }}<div class="paper-figure"><img class="entry-thumb" src="{{ . | relURL }}" alt="{{ $.Get "alt" }}"></div>{{ end }}
+  <div class="entry-copy">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</article>

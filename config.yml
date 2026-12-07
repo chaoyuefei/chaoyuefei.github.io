@@ -11,15 +11,6 @@ taxonomies:
 
 menu:
   main:
-    # - name: Curriculum
-    #   url: cv.pdf
-    # - name: Contact
-    #   url: /contact/
-    # - name: Blog
-    #   url: blog/
-    # - name: Archive
-    #   url: archive/
-
     - name: Posts
       url: posts/
       weight: 1
@@ -29,32 +20,14 @@ menu:
     - name: Archive
       url: archive/
       weight: 3
-    # - name: Curriculum
-    #   url: cv.pdf
 
-    # - name: Books
-    #   url: books/
-    #   weight: 5
-    # - name: Papers
-    #   url: papers/
-    #   weight: 2
-    # - name: Courses
-    #   url: courses/
-    #   weight: 3
-    # - name: Data
-    #   url: data/
-    # weight: 4
-    # - name: Blog
-    #   url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-    #   weight: 6
 
 params:
-  description: "I am a Ph.D student at Vrije Universiteit Brussel in Brussels, Belgium. My research focuses mostly on flexible safe cobot."
+  description: "Research on flexible, safe collaborative robots by Chaoyue Fei at Vrije Universiteit Brussel and Ghent University."
   author: Chaoyue Fei
-  # googleAnalyticsID: "G-XXXXX"
   DateFormat: "January 2006"
   defaultTheme: light
-  hideFooter: false
+  hideFooter: true
   disableThemeToggle: true
   ShowShareButtons: false
   ShowReadingTime: false
@@ -64,54 +37,13 @@ params:
   ShowBreadCrumbs: false
   ShowCodeCopyButtons: true
   ShowAllPagesInArchive: false
-  MainSections: ["books", "courses", "papers", "data"]
+  MainSections: ["posts"]
   ShowToc: false
   disableScrollToTop: true
   TocOpen: true
   ShowWordCount: false
   UseHugoToc: true
   comments: false
-  math: true
-  profileMode:
-    enabled: true
-    title: Chaoyue Fei
-    subtitle: "I am a Ph.D student at [Vrije Universiteit Brussel](https://www.vub.be/en) in Brussels, Belgium. My research focuses mostly on flexible safe cobot."
-    imageUrl: "picture.JPG"
-    imageWidth: 160
-    imageHeight: 160
-    imageTitle: Chaoyue Fei
-    buttons:
-      # - name: Papers
-      #   url: papers/
-      # - name: Courses
-      #   url: courses/
-      # - name: Data
-      #   url: data/
-      # - name: Books
-      #   url: books/
-      # - name: Tags
-      #   url: tags/
-      # - name: Curriculum
-      #   url: cv.pdf
-      - name: Posts
-        url: posts/
-      - name: Contact
-        url: /contact/
-      - name: Archive
-        url: archive/
-      # - name: Blog
-      #   url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-
-  # socialIcons:
-  #     - name: CV
-  #       url: cv.pdf
-  #     - name: Email
-  #       url: chaoyue.fei@vub.be
-  #     - name: GitHub
-  #       url: https://github.com/chaoyuefei
-  # - name: Google Scholar
-  #   url: https://scholar.google.com/citations?user=iuYvIB4AAAAJ
-
   assets:
     disableScrollBarStyle: true
   cover:
