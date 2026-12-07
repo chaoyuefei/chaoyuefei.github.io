@@ -1,7 +1,10 @@
 {{ define "main" }}
 <article class="post-single home-profile">
   <header class="post-header">
-    <img src="{{ "picture.JPG" | relURL }}" width="96" height="96" style="border-radius:50%;object-fit:cover" alt="">
+    <button class="profile-photo" type="button" aria-label="Show previous profile photo" aria-pressed="false"
+            data-previous="{{ "picture-previous.png" | relURL }}">
+      <img src="{{ "picture.JPG" | relURL }}" width="96" height="96" alt="">
+    </button>
     <div class="profile-contact">
       <h1 class="post-title">{{ .Title }}</h1>
       {{ with .Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
@@ -15,4 +18,14 @@
     </section>
   </div>
 </article>
+<script>
+  const photoButton = document.querySelector(".profile-photo");
+  const photo = photoButton.querySelector("img");
+  const currentPhoto = photo.src;
+  photoButton.addEventListener("click", () => {
+    const showPrevious = photoButton.getAttribute("aria-pressed") === "false";
+    photo.src = showPrevious ? photoButton.dataset.previous : currentPhoto;
+    photoButton.setAttribute("aria-pressed", String(showPrevious));
+  });
+</script>
 {{ end }}
