@@ -1,0 +1,61 @@
+:root {
+    --primary: rgb(30, 30, 30);
+    --secondary: rgb(108, 108, 108);
+    --tertiary: rgb(214, 214, 214);
+    --code-bg: rgb(245, 245, 245);
+    --border: rgb(238, 238, 238);
+    --accent: #d95f0e;
+}
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-y: scroll;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    color: var(--primary);
+    background: white;
+    font-size: 18px;
+    line-height: 1.6;
+    word-break: break-word;
+}
+
+body.home {
+    background: var(--code-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    line-height: 1.2;
+}
+
+p { margin: 0; }
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.main {
+    --main-width: 720px;
+    --gap: 24px;
+    max-width: calc(var(--main-width) + var(--gap) * 2);
+    margin: auto;
+    padding: var(--gap);
+}
+
+@media (max-width: 768px) {
+    .main { --gap: 14px; }
+}

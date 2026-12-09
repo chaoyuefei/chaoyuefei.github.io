@@ -1,58 +1,11 @@
 baseURL: "https://chaoyuefei.github.io/"
 title: Chaoyue Fei
-paginate: 20
-theme: PaperMod
-
-enableInlineShortcodes: true
 enableRobotsTXT: true
-
-taxonomies:
-  tag: tags
-
-menu:
-  main:
-    - name: Posts
-      url: posts/
-      weight: 1
-    - name: Contact
-      url: /contact/
-      weight: 2
-    - name: Archive
-      url: archive/
-      weight: 3
-
+disableKinds: [section, taxonomy, term, rss]
 
 params:
-  description: "Research on flexible, safe collaborative robots by Chaoyue Fei at Vrije Universiteit Brussel and Ghent University."
+  description: "Chaoyue Fei, PhD student at VUB and Ghent University, working to make collaborative robots faster and safer."
   author: Chaoyue Fei
-  DateFormat: "January 2006"
-  defaultTheme: light
-  hideFooter: true
-  disableThemeToggle: true
-  ShowShareButtons: false
-  ShowReadingTime: false
-  disableSpecial1stPost: true
-  disableAnchoredHeadings: true
-  ShowPostNavLinks: false
-  ShowBreadCrumbs: false
-  ShowCodeCopyButtons: true
-  ShowAllPagesInArchive: false
-  MainSections: ["posts"]
-  ShowToc: false
-  disableScrollToTop: true
-  TocOpen: true
-  ShowWordCount: false
-  UseHugoToc: true
-  comments: false
-  assets:
-    disableScrollBarStyle: true
-  cover:
-    hiddenInList: false
-    hiddenInSingle: true
-  label:
-    text: "Chaoyue Fei"
-    icon: favicon.ico
-    iconHeight: 18
 
 markup:
   goldmark:
@@ -62,6 +15,6 @@ markup:
     guessSyntax: true
     style: autumn
   tableOfContents:
+    startLevel: 2
     endLevel: 2
     ordered: false
-    startLevel: 2

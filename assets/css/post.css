@@ -1,0 +1,132 @@
+.site-header {
+    padding-inline: 24px;
+    background: var(--code-bg);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 44px;
+}
+
+.site-header img {
+    display: inline;
+    vertical-align: middle;
+    margin-inline-end: 8px;
+    border-radius: 6px;
+    transform: translateY(-10%);
+}
+
+.post > header {
+    margin: 24px 0 20px;
+}
+
+.post h1 {
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.post-meta {
+    color: var(--secondary);
+    font-size: 15px;
+}
+
+.toc {
+    margin: 0 2px 20px;
+    padding: 0.4em;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--code-bg);
+}
+
+.toc summary {
+    margin-inline-start: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.toc li::marker {
+    color: var(--tertiary);
+}
+
+.toc ul {
+    margin: 5px 20px 0;
+    padding: 0 10px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.post-content {
+    line-height: 1.45;
+}
+
+.post-content h2 {
+    margin: 32px 0 24px;
+    font-size: 24px;
+}
+
+.post-content h3 {
+    margin: 24px 0 16px;
+    font-size: 19px;
+}
+
+.post-content a {
+    box-shadow: 0 2px 0 var(--accent);
+}
+
+.post-content :is(p, ol, ul, figure) {
+    margin: 0 0 20px;
+}
+
+.post-content :is(ol, ul) {
+    padding-inline-start: 20px;
+    margin-inline-start: 26px;
+}
+
+.post-content li {
+    margin-top: 5px;
+}
+
+.post-content li::marker {
+    color: var(--tertiary);
+}
+
+.post-content li p {
+    margin-bottom: 0;
+}
+
+.post-content blockquote {
+    margin: 20px 0;
+    padding: 0 14px;
+    border-inline-start: 4px solid var(--tertiary);
+}
+
+.post-content code {
+    margin: auto 4px;
+    padding: 4px 6px;
+    font-size: 0.78em;
+    background: var(--code-bg);
+    border-radius: 2px;
+}
+
+.post-content pre {
+    margin: 10px 0;
+    padding: 10px;
+    overflow-x: auto;
+    border-radius: 8px;
+    background: var(--code-bg) !important;
+}
+
+.post-content pre code {
+    margin: 0;
+    padding: 0;
+    color: var(--secondary);
+}
+
+.post-content img {
+    margin: 1rem 0;
+    border-radius: 4px;
+}
+
+.post-content iframe {
+    max-width: 100%;
+}

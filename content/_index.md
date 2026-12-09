@@ -1,7 +1,8 @@
 ---
 title: Chaoyue Fei
+aliases: [/posts/, /archive/, /contact/, /tags/]
 email: chaoyue.fei@vub.be
-intro: I am a joint PhD student at Vrije Universiteit Brussel and [Ghent University](https://research.ugent.be/web/person/chaoyue-fei-1/en). My research focuses on flexible, safe collaborative robots.
+intro: I am a joint PhD student at Vrije Universiteit Brussel and [Ghent University](https://research.ugent.be/web/person/chaoyue-fei-1/en). I want to make collaborative robots faster and safer.
 ---
 
 {{< work-card image="images/orchard-pruning.jpeg" alt="Simulated robot arm poses around a tree branch during orchard pruning" >}}

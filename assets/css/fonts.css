@@ -24,6 +24,6 @@ body {
     font-family: "Ubuntu Sans", system-ui, sans-serif;
 }
 
-code, pre, kbd, samp, a[href^="https://doi.org/"] {
+code, pre, kbd, samp {
     font-family: "Ubuntu Sans Mono", monospace;
 }
