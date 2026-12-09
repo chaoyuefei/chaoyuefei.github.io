@@ -1,4 +1,5 @@
 .home-profile .post-title {
+    line-height: 1.2;
     margin: 0;
     font-size: 32px;
     font-weight: 600;
@@ -97,7 +98,7 @@
     display: grid;
 }
 
-.home-profile .post-header { gap: 12px; margin-bottom: 16px; }
+.home-profile .post-header { gap: 12px; margin-bottom: 8px; }
 .profile-contact { gap: 4px; justify-items: start; }
 .home-profile .post-content { gap: 32px; }
 .home-profile .post-content > p,
@@ -108,6 +109,7 @@
 
 @media (min-width: 601px) {
     .main:has(> .home-profile) { --main-width: 792px; padding-inline: 20px; max-width: calc(var(--main-width) + 40px); }
+    .home-profile .post-header { margin-top: 8px; }
     .home-card { grid-template-columns: min(32%, 230px) minmax(0, 1fr); gap: 24px; align-items: center; }
     .paper-figure { aspect-ratio: 5 / 3; }
 }
