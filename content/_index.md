@@ -7,11 +7,11 @@ intro: I am a joint PhD student at Vrije Universiteit Brussel and [Ghent Univers
 
 {{< work-card image="images/gmrm.webp" alt="At the SCARA robot’s singular configuration, GMRM in the reachable plane is 1.04 kg while full-space MRM diverges." >}}
 
-### Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation
+### [Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation](https://doi.org/10.1109/LRA.2026.3763919)
 
 **Chaoyue Fei**, Hafsa Nouhi, Gaoyuan Liu, Tom Lefebvre, Bram Vanderborght, Frederik Ostyn, Guillaume Crevecoeur, and Greet Van de Perre
 
-IEEE Robotics and Automation Letters · Accepted
+IEEE Robotics and Automation Letters · 2026
 {{< /work-card >}}
 
 {{< work-card image="images/orchard-pruning.jpeg" alt="Simulated robot arm poses around a tree branch during orchard pruning" >}}
