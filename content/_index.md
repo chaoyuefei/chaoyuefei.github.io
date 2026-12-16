@@ -2,7 +2,7 @@
 title: Chaoyue Fei
 aliases: [/posts/, /archive/, /contact/, /tags/]
 email: chaoyue.fei@vub.be
-intro: I am a joint PhD student at Vrije Universiteit Brussel and [Ghent University](https://research.ugent.be/web/person/chaoyue-fei-1/en). I want to make collaborative robots faster and safer.
+intro: I am a joint PhD student at [Vrije Universiteit Brussel](https://researchportal.vub.be/en/persons/chaoyue-fei/) and [Ghent University](https://research.ugent.be/web/person/chaoyue-fei-1/en). I want to make collaborative robots faster and safer.
 ---
 
 {{< work-card image="images/gmrm.webp" alt="At the SCARA robot’s singular configuration, GMRM in the reachable plane is 1.04 kg while full-space MRM diverges." >}}
