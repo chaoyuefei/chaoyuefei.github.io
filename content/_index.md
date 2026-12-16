@@ -12,6 +12,8 @@ intro: I am a joint PhD student at Vrije Universiteit Brussel and [Ghent Univers
 **Chaoyue Fei**, Hafsa Nouhi, Gaoyuan Liu, Tom Lefebvre, Bram Vanderborght, Frederik Ostyn, Guillaume Crevecoeur, and Greet Van de Perre
 
 IEEE Robotics and Automation Letters · 2026
+
+[Project](https://chaoyuefei.github.io/gmrm/) · [Code](https://github.com/chaoyuefei/gmrm-code)
 {{< /work-card >}}
 
 {{< work-card image="images/orchard-pruning.jpeg" alt="Simulated robot arm poses around a tree branch during orchard pruning" >}}
